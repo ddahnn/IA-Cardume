@@ -9,7 +9,7 @@ Original file is located at
 
 import os
 
-os.environ["GOOGLE_API"] = 'AIzaSyDoC2_dVBdSHApMP45QFhajvikbh-u5hAM'
+os.environ["GOOGLE_API"] = 'sua chave api aqui '
 
 import langchain_google_genai
 from crewai import Agent, Task, Crew, Process, LLM
